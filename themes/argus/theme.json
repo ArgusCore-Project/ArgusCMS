@@ -1,0 +1,12 @@
+{
+    "slug": "argus",
+    "name": "Argus",
+    "description": "The default look: dark, fel green, for a Legion server.",
+    "version": "1.0.0",
+    "author": "ArgusCMS",
+    "styles": ["argus.css"],
+    "options": {
+        "accent": { "label": "Accent colour", "type": "color", "default": "#a8e63c" },
+        "ground": { "label": "Background colour", "type": "color", "default": "#0a0d09" }
+    }
+}

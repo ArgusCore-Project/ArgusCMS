@@ -1,0 +1,10 @@
+{
+    "slug": "game-admin",
+    "name": "Game admin tools",
+    "description": "For the team: bans, who is online and the server console in the admin panel. For players: unstuck and revive for their own characters.",
+    "version": "1.0.0",
+    "author": "ArgusCMS",
+    "namespace": "Modules\\GameAdmin",
+    "provider": "Provider",
+    "requires": []
+}

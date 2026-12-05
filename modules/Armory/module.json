@@ -1,0 +1,10 @@
+{
+    "slug": "armory",
+    "name": "Armory",
+    "description": "Characters, guilds, rankings and who is online, read from the realms.",
+    "version": "1.0.0",
+    "author": "ArgusCMS",
+    "namespace": "Modules\\Armory",
+    "provider": "Provider",
+    "requires": []
+}

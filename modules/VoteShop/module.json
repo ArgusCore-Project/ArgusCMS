@@ -1,0 +1,10 @@
+{
+    "slug": "vote-shop",
+    "name": "Vote and shop",
+    "description": "Players earn points by voting for the server on toplists and spend them on items, sent to a character by in-game mail.",
+    "version": "1.0.0",
+    "author": "ArgusCMS",
+    "namespace": "Modules\\VoteShop",
+    "provider": "Provider",
+    "requires": []
+}

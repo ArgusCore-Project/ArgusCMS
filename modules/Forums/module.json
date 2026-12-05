@@ -1,0 +1,10 @@
+{
+    "slug": "forums",
+    "name": "Forums",
+    "description": "Boards, topics and replies for the community, with pinning, locking and hiding for the team.",
+    "version": "1.0.0",
+    "author": "ArgusCMS",
+    "namespace": "Modules\\Forums",
+    "provider": "Provider",
+    "requires": []
+}
